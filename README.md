@@ -3,8 +3,8 @@
 A clean, dependency-free Java console application implementing the classic word-guessing game **Hangman** (`Hangman.java`). Built strictly on standard `java.util.*` utilities, featuring ASCII gallows visualization, state tracking, and multi-layer input validation.
 
 ## Links
-- **Presentation (Google Slides):** [Open Presentation](#) *(https://drive.google.com/file/d/1wO4KTWKUiX_Pj4PKaIDy2G_IIMSXctTA/view?usp=sharing)*
-- **Video Walkthrough:** [Watch Video](#) *(https://docs.google.com/videos/d/1CqtVPncW3n-roKeNpLF1L1ACiZvjvAWoLZ6R4Ifwukg/play?usp=sharing)*
+- **Presentation (Google Slides):** [Open Presentation](#https://drive.google.com/file/d/1wO4KTWKUiX_Pj4PKaIDy2G_IIMSXctTA/view?usp=sharing)
+- **Video Walkthrough:** [Watch Video](#https://docs.google.com/videos/d/1CqtVPncW3n-roKeNpLF1L1ACiZvjvAWoLZ6R4Ifwukg/play?usp=sharing)
 
 ## Overview
 ### Design & Architecture
